@@ -174,4 +174,4 @@ rostopic echo /visualizer_svgs -n 1
 - [設定ガイド](configuration-guide.md) - 詳細な設定オプション
 - [複数トピック統合機能](multi-topic-integration.md) - 効率的なデータ管理
 - [時間軸対応機能](time-seeking.md) - 時間シーク機能の活用
-- [レイヤー管理](layer-management.md) - SVGレイヤーの制御
+- [レイヤー管理](configuration-guide.md) - SVGレイヤーの制御
